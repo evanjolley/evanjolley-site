@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — nofun</title>
+<style>
+  :root { --ink:#08090B; --text:#F3F4F6; --muted:#868C95; --hair:#23272E; --hold:#5BE49B; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:72px 24px 120px; background:var(--ink); color:var(--text);
+    font:16px/1.65 ui-sans-serif,-apple-system,"SF Pro Text",Inter,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  main { max-width:38rem; margin:0 auto; }
+  h1 { font-size:1.6rem; font-weight:600; letter-spacing:-.02em; margin:0 0 .4rem; }
+  h1 + p { color:var(--hold); font-weight:500; margin:0 0 .2rem; }
+  h2 {
+    font-size:.78rem; font-weight:600; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--muted); margin:2.9rem 0 .7rem; padding-top:1.6rem;
+    border-top:1px solid var(--hair);
+  }
+  p { margin:0 0 1.05rem; color:#D6D9DE; }
+  a { color:var(--hold); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  @media (prefers-color-scheme: light) {
+    :root { --ink:#FFF; --text:#0B0C0E; --muted:#5C636E; --hair:#E4E7EB; --hold:#0F9A5E; }
+    p { color:#33383F; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p>nofun</p>
+<p>Effective 25 October 2026</p>
+<h2>The short version</h2>
+<p>nofun collects nothing. It has no account, no analytics, no advertising, and no servers. It makes no network requests of any kind. Nothing it learns about you ever leaves your phone, because there is nowhere for it to go.</p>
+<p>The rest of this document explains what that means in each place you might reasonably worry about it.</p>
+<h2>The camera</h2>
+<p>nofun unlocks apps when you hold eye contact with the front camera. To do that it uses ARKit face tracking, which runs entirely on your device.</p>
+<p>The camera is on only while a stare is running. It is off everywhere else in the app and it is never on in the background.</p>
+<p>No image, no video, and no frame from the camera is written to disk, sent anywhere, or kept after the stare ends. The app reads the direction your eyes and head are pointing, uses it to decide whether to keep counting, and discards it. There is no face print, no biometric template, and no recording.</p>
+<p>nofun cannot recognize you. It cannot tell you apart from anyone else. It only knows whether a face is looking at the lens right now.</p>
+<h2>The apps and sites you block</h2>
+<p>Blocking uses Apple&#x27;s Screen Time APIs, and Apple designed them so that an app like this one learns as little as possible.</p>
+<p>When you choose what to block, the choosing happens inside a picker that Apple provides and nofun cannot see into. What comes back is a set of opaque tokens. They are not names, not bundle identifiers, and not URLs, and nofun has no way to turn them back into any of those things.</p>
+<p>So nofun does not know which apps you blocked. It does not know which websites you blocked. It cannot read your usage history, cannot tell when you opened something, and cannot see anything you do inside an app once it is unlocked.</p>
+<h2>What is stored on your phone</h2>
+<p>nofun keeps a small amount of state on your phone, in a container shared between nofun and its own extensions.</p>
+<p>What you block, as the opaque token set described above. Your prices, meaning how long a stare costs and how many minutes it buys, along with your other settings. The state of your current unlock window and the bookkeeping that re-locks it when the window ends. How far you got through setup. Your gaze thresholds, which are the sensitivity settings you can adjust.</p>
+<p>A history of your unlocks for the last 90 days. Each entry records when a stare passed or was abandoned, what it cost, how many minutes it bought and how many you used. It holds no app names and nothing about what you did while unlocked. It exists so the app can show your streak and statistics and write the weekly summary, and entries older than 90 days are deleted.</p>
+<p>Notifications, such as the notice that a window is ending and the weekly summary, are scheduled on the phone itself. There is no notification server. You can turn both off in Settings.</p>
+<p>That is everything. All of it lives on the device. Deleting the app deletes it.</p>
+<h2>Third parties</h2>
+<p>There are none. nofun contains no third-party code, no software development kits, no trackers, and no analytics of any kind. It has no advertising and no advertising identifiers. Nothing about you is sold, shared, or disclosed, because nothing about you is collected.</p>
+<p>If your device backs up to iCloud, the settings above may be included in that backup, which is between you and Apple and is governed by Apple&#x27;s privacy policy rather than this one.</p>
+<h2>Children</h2>
+<p>nofun is not directed at children and does not knowingly collect anything from anyone, of any age.</p>
+<h2>Your rights</h2>
+<p>There is no data to request, correct, export, or delete, because none of it exists outside your phone. Deleting the app removes everything it kept.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the effective date above changes with it. Since the app has no way to contact you, any change will appear here.</p>
+<h2>Contact and support</h2>
+<p><a href="mailto:evanjjolley@gmail.com">evanjjolley@gmail.com</a></p>
+</main>
+</body>
+</html>
